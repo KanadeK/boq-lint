@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "description": "BOQ Lint（清单校核）是一款面向工程造价与 Quantity Surveying 工作流的本地工程量清单 Excel 辅助检查器。",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.12.0 <23",
     "pnpm": "10.13.1"

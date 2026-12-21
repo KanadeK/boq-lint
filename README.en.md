@@ -117,4 +117,4 @@ The v0.2.0–v0.5.0 plan, suggested repository topics, and good-first-issue idea
 
 ## License
 
-[MIT](LICENSE) © BOQ Lint contributors
+[MITNC-1.0](LICENSE) © BOQ Lint contributors

@@ -185,4 +185,4 @@ v0.1.0 只实现 Excel 本地检查。v0.2.0 至 v0.5.0 的规划、建议仓库
 
 ## License
 
-[MIT](LICENSE) © BOQ Lint contributors
+[MITNC-1.0](LICENSE) © BOQ Lint contributors
